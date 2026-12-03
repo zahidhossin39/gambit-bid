@@ -1,0 +1,27 @@
+{
+  "name": "gambit-bid",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Gambit Bid: a fast 2-player tactics duel where you secretly bid for the first move.",
+  "scripts": {
+    "dev": "vite",
+    "dev:server": "node --watch server/server.ts",
+    "build": "vite build",
+    "start": "node server/server.ts",
+    "test": "node --test tests/rules.test.ts tests/ai.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/ws": "8.18.2",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}

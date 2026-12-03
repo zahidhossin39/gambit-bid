@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#050814" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Gambit Bid: secretly bid for the first move, then outthink your rival. A fast 2-player tactics duel for phone and web." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Gambit Bid" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <title>Gambit Bid</title>
+    <style>
+      /* First paint before CSS loads: no white flash. */
+      html,
+      body {
+        background: #050814;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Gambit Bid needs JavaScript to run.</noscript>
+    <script type="module" src="/src/client/main.ts"></script>
+  </body>
+</html>
