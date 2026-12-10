@@ -50,6 +50,8 @@ PORT=8080 npm start   # http://localhost:8080; health check at /healthz
 
 Put it behind any HTTPS proxy that forwards WebSockets.
 
+**Render (free).** `render.yaml` sets up one free web service that builds the client and runs the server, so the page and online play share one address. `.node-version` pins Node 22. In Render, choose **New > Blueprint**, pick this repo and the branch that holds `render.yaml`, then **Apply**. The game is then live at `https://gambit-bid.onrender.com` (or a similar name if that one is taken). On the free plan the service sleeps after 15 minutes with no players and takes about a minute to wake on the next visit, and open rooms are lost when it sleeps or redeploys.
+
 **Static hosting.** The build uses relative paths, so `dist/` works from any subfolder, such as GitHub Pages. Point the client at a separately hosted game server when you build:
 
 ```bash

@@ -1,0 +1,11 @@
+# Render Blueprint: one free web service that serves the game page and runs
+# the online match server (WebSocket at /ws) in the same Node process.
+services:
+  - type: web
+    name: gambit-bid
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
